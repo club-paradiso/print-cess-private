@@ -19,9 +19,9 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "i18next": "27.2.2"
+    "i18next": "27.2.10"
   },
   "devDependencies": {
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
